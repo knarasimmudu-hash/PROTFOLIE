@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website" />
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Your Name</h1>
+        <h2>ECE Student | Aspiring VLSI & Software Engineer</h2>
+        <p class="intro">I am an Electronics and Communication Engineering student interested in technology, programming, and chip design. I enjoy learning new skills and building practical projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View My Work</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="avatar">YN</div>
+        <h3>Your Name</h3>
+        <p>Electronics & Communication Engineering</p>
+        <span class="availability">Open to learning opportunities</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="panel">
+        <p>I am currently pursuing B.Tech in Electronics and Communication Engineering. I am developing my foundations in C programming, web development, digital electronics, and VLSI. My goal is to apply what I learn through hands-on projects and internships.</p>
+        <div class="facts">
+          <div><strong>Degree</strong><span>B.Tech – ECE</span></div>
+          <div><strong>Interests</strong><span>VLSI, Embedded Systems, Software</span></div>
+          <div><strong>Learning</strong><span>C, HTML, CSS, JavaScript</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">My Skills</h2>
+      <div class="skill-grid">
+        <article class="skill"><h3>HTML</h3><p>Building webpage structure</p></article>
+        <article class="skill"><h3>CSS</h3><p>Styling responsive webpages</p></article>
+        <article class="skill"><h3>JavaScript</h3><p>Adding webpage interaction</p></article>
+        <article class="skill"><h3>C Programming</h3><p>Learning programming fundamentals</p></article>
+        <article class="skill"><h3>Git & GitHub</h3><p>Version control and code sharing</p></article>
+        <article class="skill"><h3>Digital Electronics</h3><p>ECE and VLSI fundamentals</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <span class="project-number">01</span><h3>Personal Portfolio Website</h3>
+          <p>A responsive website to introduce myself, display my skills, and share my projects.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project">
+          <span class="project-number">02</span><h3>C Programming Practice</h3>
+          <p>A collection of beginner C programs covering variables, data types, conditions, and loops.</p>
+          <div class="tags"><span>C</span><span>Programming</span></div>
+        </article>
+        <article class="project">
+          <span class="project-number">03</span><h3>ECE Mini Project</h3>
+          <p>Replace this card with your actual ECE, embedded systems, or digital electronics project.</p>
+          <div class="tags"><span>ECE</span><span>Hardware</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="contact-intro">Have an internship opportunity or want to discuss a project? Send me a message.</p>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name" />
+        <label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com" />
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required placeholder="Write your message"></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+      <p class="email-note">You can also add your email and LinkedIn/GitHub links here.</p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Your Name. Built with HTML, CSS, JavaScript and Node.js.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
